@@ -6,7 +6,7 @@
  *
  * Copyright (c) 2014, Linaro Limited
  * Copyright (c) 2014, STMicroelectronics International N.V.
- * Copyright 2024 NXP
+ * Copyright 2024, 2026 NXP
  */
 #include "xtest_test.h"
 #include "xtest_helpers.h"
@@ -155,10 +155,10 @@ struct pbkdf2_case {
  *  - The OP-TEE HSE driver's key groups list - see hse-keygroup-define
  *    macros in core/drivers/crypto/hse/crypto.mk
  */
-#define DUMMY_RAM_AES_KEY_HANDLE    GET_KEY_HANDLE(HSE_KEY_CATALOG_ID_RAM, 0, 0)
-#define DUMMY_RAM_HMAC_KEY_HANDLE   GET_KEY_HANDLE(HSE_KEY_CATALOG_ID_RAM, 1, 0)
-#define DUMMY_NVM_AES_KEY_HANDLE    GET_KEY_HANDLE(HSE_KEY_CATALOG_ID_NVM, 1, 0)
-#define DUMMY_NVM_HMAC_KEY_HANDLE   GET_KEY_HANDLE(HSE_KEY_CATALOG_ID_NVM, 2, 0)
+#define DUMMY_RAM_AES_KEY_HANDLE    GET_KEY_HANDLE(HSE_KEY_CATALOG_ID_RAM, 5, 0)
+#define DUMMY_RAM_HMAC_KEY_HANDLE   GET_KEY_HANDLE(HSE_KEY_CATALOG_ID_RAM, 6, 0)
+#define DUMMY_NVM_AES_KEY_HANDLE    GET_KEY_HANDLE(HSE_KEY_CATALOG_ID_NVM, 3, 4)
+#define DUMMY_NVM_HMAC_KEY_HANDLE   GET_KEY_HANDLE(HSE_KEY_CATALOG_ID_NVM, 4, 3)
 
 /* Test vectors for derived keys exported as AES key handles.
  * Inspired from RFC-6070 and the original regression_8000.c,

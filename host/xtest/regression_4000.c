@@ -2,7 +2,7 @@
 /*
  * Copyright (c) 2014, STMicroelectronics International N.V.
  * Copyright (c) 2021, SumUp Services GmbH
- * Copyright 2023-2024 NXP
+ * Copyright 2023-2024, 2026 NXP
  */
 
 #include <stdio.h>
@@ -6294,22 +6294,22 @@ static const uint8_t hse_magic[] = {
 #define HSE_MAGIC_SIZE		ARRAY_SIZE(hse_magic)
 #define PROVISION_KEYS_NUM	3
 
-#define HSE_AES_NVM_GROUP	8
-#define HSE_AES_NVM_SLOT	1
+#define HSE_AES_NVM_GROUP	3
+#define HSE_AES_NVM_SLOT	3
 
-#define HSE_HMAC_NVM_GROUP	2
-#define HSE_HMAC_NVM_SLOT	1
+#define HSE_HMAC_NVM_GROUP	4
+#define HSE_HMAC_NVM_SLOT	2
 
-#define HSE_RSA_PAIR_GROUP	6
+#define HSE_RSA_PAIR_GROUP	9
 #define HSE_RSA_PAIR_SLOT	0
 
-#define HSE_RSA_PUB_GROUP	5
+#define HSE_RSA_PUB_GROUP	10
 #define HSE_RSA_PUB_SLOT	0
 
-#define HSE_ECC_PAIR_GROUP	3
+#define HSE_ECC_PAIR_GROUP	11
 #define HSE_ECC_PAIR_SLOT	0
 
-#define HSE_ECC_PUB_GROUP	4
+#define HSE_ECC_PUB_GROUP	12
 #define HSE_ECC_PUB_SLOT	0
 
 #define HSE_STD_ECC_MAX_KEY_LEN 32
